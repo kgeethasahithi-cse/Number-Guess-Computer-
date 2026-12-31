@@ -57,9 +57,6 @@ user input, and random number generation.
 - Add a timer.
 - Improve the user interface.
 
-## 👨‍💻 Author
-Developed by: Kammara Geetha Sahithi
-
 ## ⭐ Conclusion
 The Number Guessing Game is a beginner-friendly
 project that demonstrates fundamental programming
